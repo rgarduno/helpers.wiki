@@ -4,5 +4,5 @@ Welcome to the helper's wiki!
 
 ***
 
-#### Apr. 23, 2012 — Docs
+#### Dec. 30, 2021 — Docs
 Initial release
